@@ -1,0 +1,40 @@
+# Configuration des utilisateurs fictifs et groupes d'accès pour MaintiDoc (Livrable 2)
+# Chaque document dans corpus/inventaire.csv définit une liste de groupes autorisés (groupes_acces).
+# Un utilisateur ne peut consulter que les documents dont au moins un groupe recoupe ses groupes.
+
+utilisateurs:
+  tech_benelli:
+    nom_complet: "Karim Benali — Technicien Armurerie Benelli & Beretta"
+    role: "technicien_maintenance"
+    groupes:
+      - armurerie_benelli
+      - armurerie_beretta
+      - commun
+
+  tech_remington:
+    nom_complet: "Salma El Idrissi — Technicienne Armurerie Remington & Browning"
+    role: "technicien_maintenance"
+    groupes:
+      - armurerie_remington
+      - armurerie_browning
+      - commun
+
+  agent_anef:
+    nom_complet: "Youssef Hassani — Inspecteur Réglementation ANEF & Faune"
+    role: "inspecteur_reglementation"
+    groupes:
+      - reglementation_chasse
+      - faune_gibier
+      - commun
+
+  admin_maintidoc:
+    nom_complet: "Responsable Maintenance & Conformité"
+    role: "administrateur"
+    groupes:
+      - armurerie_benelli
+      - armurerie_beretta
+      - armurerie_remington
+      - armurerie_browning
+      - reglementation_chasse
+      - faune_gibier
+      - commun

@@ -1,0 +1,5 @@
+Composant,Option,Qualité,Temps,Mémoire,Licence,Décision
+OCR local,PaddleOCR 2.10 (PP-OCRv4),Meilleure reconnaissance FR et AR sur scans ANEF/FRMC (mises en page multi-colonnes),~2.8 s / page (CPU),~1.4 Go RAM,Apache 2.0,Retenu
+OCR local,Tesseract OCR 5.x (pytesseract),Correct sur FR imprimé net mais dégradé sur tableaux/scans AR inclinés,~1.6 s / page (CPU),~0.4 Go RAM,Apache 2.0,Écarté
+Encodeur texte-image,OpenCLIP xlm-roberta-base-ViT-B-32 (laion5b_s13b_b90k),Représentation multilingue native (FR/EN/AR) permettant la recherche d'images par requête française,~0.12 s / image (CPU),~1.8 Go RAM,MIT,Retenu
+Encodeur texte-image,OpenCLIP ViT-B-32 (laion2b_s34b_b79k),Bon alignement en anglais mais perte de rappel sur requêtes françaises sans traduction,~0.05 s / image (CPU),~0.9 Go RAM,MIT,Écarté

@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Quel gibier est représenté sur cette photo et à quel groupe réglementaire appartient-il ?,corpus/images/Pigeon_ramier.jpg,agent_anef,gibier_pigeon_ramier p.1,photo
+Q02,Identifier cette espèce de grand gibier et les règles d'ouverture de sa chasse au Maroc.,corpus/images/Sanglier.jpg,agent_anef,gibier_sanglier p.1 ; anef_arrete_2026_2027_fr p.1,photo
+Q03,À quelle espèce appartient cet oiseau migrateur sur la photo ?,corpus/images/Bécasse.jpg,agent_anef,gibier_becasse p.1,photo
+Q04,Identifier ce gibier sédentaire sur l'image et vérifier son statut dans l'arrêté ANEF.,corpus/images/Perdrix gambra.jpg,agent_anef,gibier_perdrix_gambra p.1,photo
+Q05,Quel oiseau aquatique figure sur cette photographie ?,corpus/images/Canard colvert.jpg,agent_anef,gibier_canard_colvert p.1,photo
+Q06,Identifier ce lagomorphe présent sur l'image de référence.,corpus/images/Lièvre.jpg,tech_benelli,gibier_lievre p.1,photo
+Q07,Comment démonter le canon et l'ensemble mobile du fusil Benelli M4 Tactical ?,,tech_benelli,benelli_m4_tactical,texte
+Q08,Quelle est la procédure de sélection entre mode semi-automatique et mode à pompe sur le Benelli M3 ?,,tech_benelli,benelli_m3_convertible,texte
+Q09,Comment nettoyer et lubrifier le système à inertie du Benelli M2 Tactical ?,,tech_benelli,benelli_m2_tactical,texte
+Q10,Quelles sont les consignes de sécurité avant le démontage du Beretta superposé Cartella ?,,tech_benelli,beretta_cartella_ou,texte
+Q11,Quelle différence de procédure de nettoyage existe entre le manuel Beretta Semi-Auto 2023 et la version Février 2026 ?,,tech_benelli,beretta_semiauto_2026 ; beretta_semiauto_2023,contradictoire
+Q12,Quel est le calibre et la capacité du magasin du Remington 870 selon les manuels disponibles ?,,tech_remington,remington_870_manual,texte
+Q13,Comment débloquer une culasse coincée (bound bolt assembly) sur le Remington V3 ?,,tech_remington,remington_v3_addendum,texte
+Q14,Comment installer le guidon HiViz ETA sur un fusil Remington ?,,tech_remington,remington_hiviz_sight,texte
+Q15,Quelle version de la réglementation de chasse s'applique entre le Dahir de 1923 et l'arrêté annuel 2026-2027 de l'ANEF ?,,agent_anef,anef_arrete_2026_2027_fr ; frmc_dahir_1923_fr,contradictoire
+Q16,Quelles sont les règles d'organisation des battues contre les animaux nuisibles (قرار تنظيم الحيوانات الضارة) ?,,agent_anef,frmc_animaux_nuisibles_ar,ocr_arabe
+Q17,Quelles sont les procédures d'entretien comparées entre le Browning BPS et le Browning 825 ?,,tech_remington,browning_bps ; browning_825,ambigu
+Q18,Comment démonter le mécanisme de détente du Remington 870 ?,,tech_benelli,aucun (accès refusé),acces
+Q19,Quelle est la procédure de maintenance du système ARGO du Benelli M4 Tactical ?,,tech_remington,aucun (accès refusé),acces
+Q20,Comment régler le choke du Beretta Semi-Auto 2026 ?,,agent_anef,aucun (accès refusé),acces

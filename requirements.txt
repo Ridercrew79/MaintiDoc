@@ -1,0 +1,44 @@
+# Extraction PDF & documents
+pymupdf==1.25.5
+python-docx==1.1.2
+
+# OCR local (benchmark Tesseract vs PaddleOCR)
+pytesseract==0.3.13
+paddleocr==2.10.0
+paddlepaddle==3.0.0
+pillow==11.2.1
+
+# Embeddings texte (BGE-M3) & texte-image multilingue (OpenCLIP)
+torch==2.6.0
+torchvision==0.21.0
+sentence-transformers==4.1.0
+open-clip-torch==2.32.0
+transformers==4.51.3
+huggingface-hub==0.30.2
+
+# Découpage & utilitaires RAG
+langchain-text-splitters==0.3.8
+numpy==2.2.4
+pandas==2.2.3
+psutil==7.0.0
+pyyaml==6.0.2
+python-dotenv==1.1.0
+
+# Base vectorielle, métadonnées et stockage objet
+qdrant-client==1.14.2
+sqlalchemy==2.0.40
+psycopg2-binary==2.9.10
+minio==7.2.15
+
+# API & interface de test
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+streamlit==1.44.1
+requests==2.32.3
+httpx==0.28.1
+pydantic==2.11.3
+pydantic-settings==2.9.1
+
+# Tests
+pytest==8.3.5

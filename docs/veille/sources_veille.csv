@@ -1,0 +1,7 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,BGE M3-Embedding: Multi-Lingual Multi-Functionality Multi-Granularity Text Embeddings Through Self-Knowledge Distillation,Chen et al. (BAAI),article_scientifique,2024-02,https://arxiv.org/abs/2402.03216,indexation ; recherche_hybride ; multilingue,2026-12-01,Equipe MaintiDoc
+S2,Qdrant Filtering Documentation — Payload Indexing and Pre-Filtering,Qdrant,documentation,2025-11,https://qdrant.tech/documentation/concepts/filtering/,metadonnees ; controle_acces,2026-12-01,Equipe MaintiDoc
+S3,OpenCLIP: An open source implementation of OpenAI's CLIP (Multilingual XLM-RoBERTa models),LAION / ML Foundations,documentation,2024-10,https://github.com/mlfoundations/open_clip,recherche_multimodale,2026-12-01,Equipe MaintiDoc
+S4,PyMuPDF Documentation — Text, Tables and Image Extraction,Artifex Software,documentation,2025-09,https://pymupdf.readthedocs.io/en/latest/,ingestion ; decoupage,2026-12-01,Equipe MaintiDoc
+S5,Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods,Cormack et al. (SIGIR),article_scientifique,2009-07,https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf,recherche_hybride ; fusion_rrf,2026-12-01,Equipe MaintiDoc
+S6,Evaluating Retrieval-Augmented Generation Systems (Recall@K and MRR Metrics),Qdrant / RAG Evaluation Guide,documentation,2025-05,https://qdrant.tech/documentation/guides/retrieval-quality/,evaluation,2026-12-01,Equipe MaintiDoc

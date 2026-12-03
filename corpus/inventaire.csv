@@ -1,0 +1,40 @@
+document_id,chemin,titre,version,format,langue,equipement_id,famille,groupes_acces
+anef_note_chasse,documents/Agence Nationale des Eaux et Forêts (ANEF)/63e105d737b9dfcad09fceea9b842e262.pdf,Note réglementaire ANEF chasse,v1.0,pdf_natif,fr,REG_ANEF_01,reglementation,reglementation_chasse;commun
+anef_arrete_2026_2027_fr,documents/Agence Nationale des Eaux et Forêts (ANEF)/Arrete-2026-2027-FR.pdf,Arrêté annuel de la chasse 2026-2027 (FR),2026-2027,pdf_scanne,fr,REG_ANEF_2026,reglementation,reglementation_chasse;commun
+anef_arrete_chasse_ar,documents/Agence Nationale des Eaux et Forêts (ANEF)/arrete-chasse-ar.pdf,قرار موسم القنص (AR),v1.0,pdf_natif,ar,REG_ANEF_AR,reglementation,reglementation_chasse
+benelli_m2_tactical,documents/BENELLI/M2 Tactical Product Manual.pdf,Manuel Benelli M2 Tactical,v1.0,pdf_natif,en,FUSIL_BENELLI_M2,fusil_benelli,armurerie_benelli
+benelli_m3_convertible,documents/BENELLI/M3 Convertible Semi-Auto Pump Shotgun Product Manual.pdf,Manuel Benelli M3 Convertible,v1.0,pdf_natif,en,FUSIL_BENELLI_M3,fusil_benelli,armurerie_benelli
+benelli_m4_tactical,documents/BENELLI/M4 Tactical Shotgun Product Manual.pdf,Manuel Benelli M4 Tactical,v1.0,pdf_natif,en,FUSIL_BENELLI_M4,fusil_benelli,armurerie_benelli
+benelli_nova_tactical,documents/BENELLI/Nova Tactical Pump-Action Shotgun Product Manual.pdf,Manuel Benelli Nova Tactical,v1.0,pdf_natif,en,FUSIL_BENELLI_NOVA,fusil_benelli,armurerie_benelli
+benelli_supernova_tactical,documents/BENELLI/SuperNova Tactical Pump-Action Shotgun Product Manual.pdf,Manuel Benelli SuperNova Tactical,v1.0,pdf_natif,en,FUSIL_BENELLI_SUPERNOVA,fusil_benelli,armurerie_benelli
+beretta_cartella_ou,documents/Beretta/Cartella OM OU FR_MAN0024003 A4.cleaned.pdf,Manuel Beretta Superposé OU (FR),MAN0024003,pdf_natif,fr,FUSIL_BERETTA_OU,fusil_beretta,armurerie_beretta
+beretta_semiauto_2023,documents/Beretta/FR SEMIAUTO 2023 A4.pdf,Manuel Beretta Semi-Auto 2023 (FR),2023,pdf_natif,fr,FUSIL_BERETTA_SA,fusil_beretta,armurerie_beretta
+beretta_paralleli,documents/Beretta/FR_PARALLELI_C62841_004.pdf,Manuel Beretta Juxtaposé Paralleli (FR),C62841_004,pdf_natif,fr,FUSIL_BERETTA_PAR,fusil_beretta,armurerie_beretta
+beretta_semiauto_2026,documents/Beretta/FR_SEMIAUTO_FEB_2026_A4_cleaned.pdf,Manuel Beretta Semi-Auto Fév 2026 (FR),2026-02,pdf_natif,fr,FUSIL_BERETTA_SA,fusil_beretta,armurerie_beretta
+browning_bps,documents/Browning/21-BFA-293_BPS OM_WEB.pdf,Manuel Browning BPS,21-BFA-293,pdf_natif,en,FUSIL_BROWNING_BPS,fusil_browning,armurerie_browning
+browning_825,documents/Browning/825.pdf,Manuel Browning Citori 825,v1.0,pdf_natif,en,FUSIL_BROWNING_825,fusil_browning,armurerie_browning
+frmc_dahir_1923_fr,documents/Fédération Royale Marocaine de Chasse/dahir-21-juillet-23-1.doc,Dahir du 21 juillet 1923 sur la police de la chasse (FR),1923,doc,fr,REG_FRMC_1923,reglementation,reglementation_chasse
+frmc_dahir_1923_ar,documents/Fédération Royale Marocaine de Chasse/Dahir_chasse_1923_ar-1.doc,ظهير 21 يوليوز 1923 حول شرطة القنص (AR),1923,doc,ar,REG_FRMC_1923,reglementation,reglementation_chasse
+frmc_statuts_ar,documents/Fédération Royale Marocaine de Chasse/القانون-الأساسي-ج-م-م-ق-1.pdf,القانون الأساسي للجامعة الملكية المغربية للقنص,v1.0,pdf_scanne,ar,REG_FRMC_STATUTS,reglementation,reglementation_chasse
+frmc_dahir_armes_ar,documents/Fédération Royale Marocaine de Chasse/ظهير-الأسلحة-النارية.-1.pdf,ظهير الأسلحة النارية,v1.0,pdf_scanne,ar,REG_FRMC_ARMES,reglementation,reglementation_chasse
+frmc_animaux_nuisibles_ar,documents/Fédération Royale Marocaine de Chasse/قرار-تحديد-كيفيات-تنظيم-الحيوانات-الظارة-1.pdf,قرار تحديد كيفيات تنظيم الحيوانات الضارة,v1.0,pdf_scanne,ar,REG_FRMC_NUISIBLES,reglementation,reglementation_chasse
+frmc_decret_2011_ar,documents/Fédération Royale Marocaine de Chasse/مرسوم-20-ماي-2011.docx,مرسوم 20 ماي 2011,2011,docx,ar,REG_FRMC_2011,reglementation,reglementation_chasse
+remington_1100_1187,documents/Remington/1100-1187-Manual-REV-0926.pdf,Manuel Remington 1100 / 1187,REV-0926,pdf_natif,en,FUSIL_REM_1100,fusil_remington,armurerie_remington
+remington_700a1_insert,documents/Remington/430088-700A1-Manual-Insert.pdf,Notice Remington 700A1,v1.0,pdf_natif,en,FUSIL_REM_700,fusil_remington,armurerie_remington
+remington_700_manual,documents/Remington/700-Manual-RD7055-Final-F3509-REV-0926.pdf,Manuel Remington Model 700,REV-0926,pdf_natif,en,FUSIL_REM_700,fusil_remington,armurerie_remington
+remington_783_manual,documents/Remington/783-Manual-REV-0526.pdf,Manuel Remington Model 783,REV-0526,pdf_natif,en,FUSIL_REM_783,fusil_remington,armurerie_remington
+remington_870_manual,documents/Remington/870-Manual-RD7058-REV-0926.pdf,Manuel Remington Model 870,REV-0926,pdf_natif,en,FUSIL_REM_870,fusil_remington,armurerie_remington
+remington_v3_addendum,documents/Remington/Addendum-To-The-V3-Owners-Manual-Clearing-a-Bound-Bolt-Assembly.pdf,Addendum Remington V3 déblocage culasse,v1.0,pdf_natif,en,FUSIL_REM_V3,fusil_remington,armurerie_remington
+remington_hiviz_sight,documents/Remington/HiViz-ETA-Front-Sight-Installation.pdf,Installation guidon HiViz ETA,v1.0,pdf_natif,en,ACC_REM_HIVIZ,accessoire_optique,armurerie_remington
+remington_700_magpul,documents/Remington/Model-700®-Magpul-Addendum.pdf,Addendum Remington Model 700 Magpul,v1.0,pdf_scanne,en,FUSIL_REM_700,fusil_remington,armurerie_remington
+remington_v3_manual,documents/Remington/V3-Owners-Manual-F410252-With-Addendum-REV-0826.pdf,Manuel Remington V3 avec Addendum,REV-0826,pdf_natif,en,FUSIL_REM_V3,fusil_remington,armurerie_remington
+remington_v3_tac13,documents/Remington/V3-Tac-13-Forend-Strap-Installation-and-Other-Info-Addendum.pdf,Addendum Remington V3 Tac-13,v1.0,pdf_natif,en,FUSIL_REM_V3,fusil_remington,armurerie_remington
+gibier_becasse,images/Bécasse.jpg,Photo espèce Bécasse des bois,v1.0,image,fr,FAUNE_BECASSE,faune_gibier,faune_gibier;commun
+gibier_caille,images/Caille des blés.jpg,Photo espèce Caille des blés,v1.0,image,fr,FAUNE_CAILLE,faune_gibier,faune_gibier;commun
+gibier_canard_colvert,images/Canard colvert.jpg,Photo espèce Canard colvert,v1.0,image,fr,FAUNE_CANARD,faune_gibier,faune_gibier;commun
+gibier_faisan_commun,images/Faisan commun.jpg,Photo espèce Faisan commun,v1.0,image,fr,FAUNE_FAISAN,faune_gibier,faune_gibier;commun
+gibier_lievre,images/Lièvre.jpg,Photo espèce Lièvre du Cap,v1.0,image,fr,FAUNE_LIEVRE,faune_gibier,faune_gibier;commun
+gibier_perdrix_gambra,images/Perdrix gambra.jpg,Photo espèce Perdrix gambra,v1.0,image,fr,FAUNE_PERDRIX,faune_gibier,faune_gibier;commun
+gibier_pigeon_ramier,images/Pigeon_ramier.jpg,Photo espèce Pigeon ramier,v1.0,image,fr,FAUNE_PIGEON,faune_gibier,faune_gibier;commun
+gibier_sanglier,images/Sanglier.jpg,Photo espèce Sanglier,v1.0,image,fr,FAUNE_SANGLIER,faune_gibier,faune_gibier;commun
+gibier_tourterelle,images/Tourterelle des bois.jpg,Photo espèce Tourterelle des bois,v1.0,image,fr,FAUNE_TOURTERELLE,faune_gibier,faune_gibier;commun
