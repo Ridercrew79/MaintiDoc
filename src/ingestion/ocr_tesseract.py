@@ -1,4 +1,4 @@
-"""Adaptateur OCR local basé sur Tesseract (pytesseract)."""
+
 
 from __future__ import annotations
 

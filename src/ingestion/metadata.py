@@ -1,4 +1,4 @@
-"""Chargement et validation des métadonnées depuis inventaire.csv et export elements.jsonl."""
+
 
 from __future__ import annotations
 

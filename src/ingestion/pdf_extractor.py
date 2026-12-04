@@ -1,4 +1,4 @@
-"""Extraction multimodale des PDF (PyMuPDF), images autonomes et documents Word."""
+
 
 from __future__ import annotations
 

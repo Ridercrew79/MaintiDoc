@@ -1,4 +1,4 @@
-"""Benchmarking local des outils OCR (PaddleOCR vs Tesseract) sur les PDF scannés."""
+
 
 from __future__ import annotations
 

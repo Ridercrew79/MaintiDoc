@@ -1,4 +1,4 @@
-"""Découpage des textes et tableaux (inspiré de decouper_texte_V2 du notebook).
+
 
 Justification de la taille des passages :
 - Pour BGE-M3 (fenêtre jusqu'à 8192 tokens), un découpage récursif de 1200 caractères

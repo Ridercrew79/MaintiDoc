@@ -1,4 +1,4 @@
-"""Point d'entrée de l'API FastAPI MaintiDoc (Livrable 2)."""
+
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Adaptateur OCR local basé sur PaddleOCR."""
+
 
 from __future__ import annotations
 

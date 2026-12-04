@@ -1,4 +1,4 @@
-"""Fusion de rangs réciproque (Reciprocal Rank Fusion - RRF) pour recherche multimodale."""
+
 
 from __future__ import annotations
 

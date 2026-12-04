@@ -1,4 +1,4 @@
-"""Service unifié de recherche multimodale et vérification d'accès aux pages/images."""
+
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Recherche vectorielle textuelle (BGE-M3) avec filtrage d'accès préalable dans Qdrant."""
+
 
 from __future__ import annotations
 

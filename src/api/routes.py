@@ -1,4 +1,4 @@
-"""Routes FastAPI pour la recherche multimodale et l'accès protégé aux pages/images."""
+
 
 from __future__ import annotations
 

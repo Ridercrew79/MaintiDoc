@@ -1,4 +1,4 @@
-"""Recherche visuelle (CLIP multilingue : question texte->image et photo->image) avec contrôle d'accès."""
+
 
 from __future__ import annotations
 
